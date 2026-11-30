@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/charliecrouse/mdreview/compare/v0.1.1...v0.2.0) (2026-11-30)
+
+
+### Features
+
+* **mdreview:** move Send to Agent to the inspector footer and change the comments icon ([#23](https://github.com/charliecrouse/mdreview/issues/23)) ([27b1995](https://github.com/charliecrouse/mdreview/commit/27b19958c3ff204e50be48bfaacf6eec66352e1a))
+
 ## [0.1.1](https://github.com/charliecrouse/mdreview/compare/v0.1.0...v0.1.1) (2026-11-24)
 
 
