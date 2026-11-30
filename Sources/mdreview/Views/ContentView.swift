@@ -81,37 +81,11 @@ struct ContentView: View {
         )
         .toolbar {
             ToolbarItem {
-                Button {
-                    model.send()
-                } label: {
-                    Label("Send to Agent", systemImage: "paperplane.fill")
-                        .labelStyle(.titleAndIcon)
-                    // Always laid out, so the button is the same width at 0, 9 and 99 comments.
-                    Text("\(model.unresolvedCount)")
-                        .font(.caption.bold().monospacedDigit())
-                        .frame(minWidth: 22)
-                        .background(.white.opacity(0.25), in: .capsule)
-                        .opacity(model.unresolvedCount == 0 ? 0 : 1)
+                Button("Comments", systemImage: showInspector ? "text.bubble.fill" : "text.bubble") {
+                    showInspector.toggle()
                 }
-                .buttonStyle(.glassProminent)
-                .overlay(alignment: .topTrailing) {
-                    Circle().fill(.green).frame(width: 8, height: 8)
-                        .opacity(model.agentWaiting ? 1 : 0)
-                        .accessibilityHidden(true)
-                        .allowsHitTesting(false)
-                }
-                .disabled(model.unresolvedCount == 0)
-                .accessibilityIdentifier("sendToAgent")
-                .accessibilityValue("\(model.unresolvedCount) open")
-                .help(
-                    (model.agentWaiting ? "An agent is waiting. " : "")
-                        + "Copy the review, save it and hand it to a waiting mdreview command (⌘↩)"
-                )
-            }
-            ToolbarSpacer(.fixed)
-            ToolbarItem {
-                Button("Comments", systemImage: "sidebar.right") { showInspector.toggle() }
-                    .accessibilityIdentifier("toggleInspector")
+                .help(showInspector ? "Hide Comments" : "Show Comments")
+                .accessibilityIdentifier("toggleInspector")
             }
         }
         .alert(

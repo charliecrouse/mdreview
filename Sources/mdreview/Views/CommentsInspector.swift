@@ -39,6 +39,7 @@ struct CommentsInspector: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)  // glass fills the column even when empty
         .safeAreaInset(edge: .top, spacing: 0) { InspectorHeader(model: model) }
+        .safeAreaInset(edge: .bottom, spacing: 0) { InspectorFooter(model: model) }
         .background(BehindWindowGlass().ignoresSafeArea())
         .onChange(of: model.focusedComment) { _, id in focusedField = id }
     }
