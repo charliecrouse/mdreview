@@ -5,12 +5,6 @@ struct InspectorHeader: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Label("An agent is waiting", systemImage: "circle.fill")
-                .font(.caption.weight(.medium))
-                .foregroundStyle(.green)
-                .opacity(model.agentWaiting ? 1 : 0)
-                .accessibilityHidden(!model.agentWaiting)
-                .accessibilityIdentifier("agentWaiting")
             HStack(spacing: 4) {
                 Text("Comments").font(.headline)
                 Spacer()

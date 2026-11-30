@@ -80,9 +80,9 @@ Then an agent runs `mdreview plan.md` and reads your review from the output.
 | Jump to a comment or heading | Click it in the inspector or the sidebar. **Review → Next / Previous Comment** (⌃⌘↓ / ⌃⌘↑) or the arrows in the inspector header step through the comments |
 | Confirm or reopen an agent's answer | A reply from `mdreview reply` shows under the comment. **Resolve** closes it (Open filter and the next send skip it); **Reopen** brings it back |
 | Filter comments | **All / Open / Outdated** in the inspector header, with counts. Resolved comments count as closed |
-| Show or hide the sidebar or comments | **View** menu, or the toolbar buttons |
-| Send to Agent | ⌘↩, or the toolbar button, which shows the count of open comments (resolved ones are not sent) and stays disabled when there are none. The button is the same width in every state. Overwrites the file's review in `~/Library/Application Support/mdreview/Reviews/` on each send; the result appears as a toast over the document, where you can select the saved path to copy it |
-| Review for a waiting agent | The agent runs `mdreview <file>`; an **An agent is waiting** line shows in the inspector header and a green dot appears on the toolbar button. Comment, then send. Every `mdreview` command waiting on that file gets the review; with none waiting, the review is queued for the next one |
+| Show or hide the sidebar or comments | **View** menu, or the toolbar buttons: the sidebar button on the left, the speech bubble on the right (filled while the comments are showing) |
+| Send to Agent | ⌘↩, **Review → Send to Agent**, or the full-width button at the bottom of the comment inspector. The row above it shows the count of open comments (resolved ones are not sent); the button stays disabled when there are none. Overwrites the file's review in `~/Library/Application Support/mdreview/Reviews/` on each send; the result appears as a toast over the document, where you can select the saved path to copy it |
+| Review for a waiting agent | The agent runs `mdreview <file>`; the status row above the Send button at the bottom of the inspector turns green and reads **Agent waiting**. Comment, then send. Every `mdreview` command waiting on that file gets the review; with none waiting, the review is queued for the next one |
 
 ## Limitations
 
