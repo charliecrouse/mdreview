@@ -71,6 +71,8 @@ struct ContentView: View {
             .inspector(isPresented: $showInspector) {
                 CommentsInspector(model: model)
                     .inspectorColumnWidth(300)
+                    // A container, so the header's and footer's controls keep their own identifiers.
+                    .accessibilityElement(children: .contain)
                     .accessibilityIdentifier("inspector")
             }
         }
